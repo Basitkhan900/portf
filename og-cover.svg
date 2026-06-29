@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#020617"/>
+      <stop offset=".46" stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#12231d"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" x2="1">
+      <stop offset="0" stop-color="#12b7e8"/>
+      <stop offset=".55" stop-color="#21c48d"/>
+      <stop offset="1" stop-color="#f5b84b"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <path d="M0 460C190 380 290 560 484 456s330-220 546-120c80 37 136 80 170 114v180H0Z" fill="url(#accent)" opacity=".22"/>
+  <rect x="82" y="82" width="1036" height="466" rx="38" fill="#ffffff" opacity=".08" stroke="#ffffff" stroke-opacity=".16"/>
+  <text x="120" y="250" fill="#f8fafc" font-family="Inter, Segoe UI, Arial" font-size="76" font-weight="800">Avery Stone</text>
+  <text x="122" y="318" fill="#cbd5e1" font-family="Inter, Segoe UI, Arial" font-size="34" font-weight="600">Senior MERN Stack Developer</text>
+  <text x="122" y="390" fill="#94a3b8" font-family="Inter, Segoe UI, Arial" font-size="28">React, Node.js, product engineering, and elegant digital systems.</text>
+  <circle cx="963" cy="226" r="92" fill="url(#accent)"/>
+  <text x="902" y="250" fill="#020617" font-family="Inter, Segoe UI, Arial" font-size="58" font-weight="900">AS</text>
+</svg>

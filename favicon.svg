@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="AS monogram">
+  <rect width="64" height="64" rx="18" fill="#020617"/>
+  <path d="M16 46 30.3 14h5.5L50 46h-7.2l-3-7.4H25.6L22.6 46H16Zm12-13h9.6l-4.8-12.1L28 33Z" fill="#12b7e8"/>
+  <path d="M18 50h31" stroke="#21c48d" stroke-width="4" stroke-linecap="round"/>
+</svg>
